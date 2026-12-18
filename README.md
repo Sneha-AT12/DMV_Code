@@ -1,2 +1,0 @@
-# DMV_mmml
-practicals
